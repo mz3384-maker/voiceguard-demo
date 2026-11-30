@@ -1,0 +1,10 @@
+streamlit==1.41.1
+numpy==1.26.4
+pyarrow==17.0.0
+scipy==1.14.1
+soundfile==0.13.1
+torch @ https://download.pytorch.org/whl/cpu/torch-2.5.1%2Bcpu-cp312-cp312-linux_x86_64.whl
+torchaudio @ https://download.pytorch.org/whl/cpu/torchaudio-2.5.1%2Bcpu-cp312-cp312-linux_x86_64.whl
+speechbrain==1.0.3
+huggingface-hub==0.28.1
+vosk==0.3.45
