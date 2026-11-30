@@ -1,1 +1,1 @@
-"""VoiceGuard research demo."""
+"""VoiceGuard: local experimental voice verification."""
